@@ -4,6 +4,33 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| title1 | Isabeau D'Argyll |
+| image1 | Isabeau D'Argyll Portrait.jpg |
+| name | Isabeau D'Argyll |
+| age | Unknown (mid twenties) Birth: March 21st |
+| status | Alive |
+| based_on | [https://en.wikipedia.org/wiki/Lena_Headey Lena Headey], (actress) |
+| ethnicity | Caucasian |
+| nationality | Briton/ English |
+| race | Human |
+| gender | ♀ Female |
+| hair | Brown |
+| eyes | Green |
+| occupation | Knight of the Round Table |
+| motto | "Virtus Sola Nobilitas" |
+| affiliation | The Order |
+| family | [http://theorder1886.wikia.com/wiki/Baron_Augustus_D'Argyll Augustus D'Argyll] , (adoptive father), Alastair D'Argyll † , (adoptive brother) |
+| allies | The Order |
+| enemies | Half breeds, Grayson, The Rebellion |
+| voiced_by | Alice Coulthard |
+| mocap | Alice Coulthard, Elle Newlands , |
+
+## Content
+
 - Isabeau D'Argyll***, also known as ***Lady Igraine***, or by her nickname ***Isi***, is a member of the [of the Round Table](Knights)(Knights of the Round Table). She is the adopted daughter of the [Chancellor](Lord)(Baron Augustus D'Argyll), a younger stepsister to [D'Argyll), and the hinted love interest of [Grayson](Alastair](Alastair)(Grayson). However, her pledge in the [chapter](fourteenth)(A Knight of Old) may suggest her as an eventual antagonist in a future installment.
 
 She accompanies the player during [a Knight](Always)(Always a Knight), [[An Endless Battle](Inequalities](Inequalities),)(An Endless Battle) and [Siege](Under)(Under Siege).
@@ -49,5 +76,3 @@ However, this portrait, found in the cellars of Westminster Palace, shows a youn
 
 ## References
 - [https://theorder.playstation.com/identify/characters/igraine Isabeau D'Argyll PlayStation Character Profile](Alastair](Alastair)
-[Order](Category:The)(Category:The Order)
-[[Category:Humans](Category:Characters](Category:Characters))(Category:Humans)

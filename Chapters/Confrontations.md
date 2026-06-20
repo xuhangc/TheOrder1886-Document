@@ -4,6 +4,17 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Confrontations |
+| image | 250px |
+| previous | An Uneasy Alliance |
+| next | Brothers in Arms |
+
+## Content
+
 - Confrontations** is the [chapter](tenth)(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -13,11 +24,8 @@ Igraine is the first one to see Galahad back at Westminster. Instead of telling 
 There are no objectives in this chapter.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Confrontations - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

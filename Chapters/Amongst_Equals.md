@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Amongst Equals |
+| image | 250px |
+| previous | Always a Knight |
+| next | Inequalities |
+| collectibles | 2x Document, 1x Object |
+
+## Content
+
 - Amongst Equals** is the [second chapter](Object](Object))(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*.
 
 ## Synopsis
@@ -17,7 +29,6 @@ Before leaving the base, Gallahad heads over to Tesla’s lab. Follow him to the
 - Follow Tesla
 
 ## Walkthrough
-[px](thumb|center|335)(File:Amongst Equals - Hard - Video Guide)
 
 ## Collectibles
 There are a total of three collectibles in Chapter 2.
@@ -26,5 +37,4 @@ There are a total of three collectibles in Chapter 2.
 
   - [Object](Document](Document)**)(Object)** #2: In Tesla's Laboratory, look for a a workbench in the center of the room that holds an old communicator.
 
-  - [#3: There is a pamphlet for a local brothel on a workbench near the left wall in Tesla's Laboratory.
-[Category:Chapters](Document](Document)**)(Category:Chapters)
+  - [Document](Document)** #3: There is a pamphlet for a local brothel on a workbench near the left wall in Tesla's Laboratory.

@@ -4,6 +4,24 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| title1 | Queen Guinevere |
+| image1 | Nathan-phail-liff-wmp-010-roundtable-026.png |
+| name | Guinevere |
+| status | Unknown |
+| based_on | [https://en.wikipedia.org/wiki/Guinevere Queen Guinevere] , (mythological character) |
+| race | Human |
+| gender | ♀ Female |
+| occupation | Queen , (formerly) |
+| affiliation | Knights of the Round Table |
+| family | King Arthur, (husband) Baron Augustus D'Argyll , (lover) |
+| allies | Knights of the Round Table |
+
+## Content
+
 - Queen Guinevere*** was a monarch and the wife of [Arthur](King)(King Arthur). She is never mentioned in [Order: 1886](The)(The Order: 1886), but her coat of arms visibly hangs above a wall on her throne at [Round Table](The)(Knights of the Round Table)'s chamber.
 
 ## Biography
@@ -13,4 +31,3 @@ Soon afterward, another conflict commenced between Arthur and his son, Mordred. 
 
 Unlike their fellow Knights, Arthur and Guinevere do not have seats at the Round Table in 1886. Instead, their coat of arms hang above their thrones overseeing the Round Table. In between their seats is a throne made of stone, and alongside Arthur's chair is a grail which holds [## Personality and Traits
 Guinevere is described as displaying an exemplary demeanor. She cares deeply for her fellow Knights and encourages high morals, despite her affair with Lancelot. She is equally sentimental towards Arthur and Lancelot, but is more romantically involved with the latter. She becomes easily jealous whenever another woman approaches him, even banishing Lancelot from England when he has a non-consensual affair with [https://en.wikipedia.org/wiki/Elaine_of_Corbenic Elaine of Corbenic](Blackwater](Blackwater).). In some tales, Guinevere is remorseful for her infidelity and becomes a nun to atone for her sins.
-[Category:Characters](Category:Characters)

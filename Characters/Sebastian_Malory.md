@@ -4,6 +4,35 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| title1 | Sebastien Malory |
+| name | Sebastien Malory, Perceval |
+| alias | Perceval |
+| age | Over 600 years old |
+| status | Deceased † |
+| cause_of_death | Blast wave |
+| based_on | [https://en.wikipedia.org/wiki/Sir_Perceval_of_Galles Sir Perceval of Wales] , (mythological character) |
+| ethnicity | Caucasian |
+| nationality | Welsh, French ? |
+| race | Human |
+| gender | ♂ Male |
+| hair | Grey |
+| eyes | Brown |
+| occupation | Knight Commander , (formerly, pre-game), Knight of the Round Table (formerly) |
+| motto | "Never accept Always question", "Per Fidem Intrepidus" |
+| affiliation | The Order |
+| family | [https://en.wikipedia.org/wiki/Thomas_Malory Thomas Malory] , (ancestor), Unnamed Sir Perceval †, (father) , Acheflour † , (mother) , Lady Amour † , (wife) , King Arthur , (uncle) , [https://en.wikipedia.org/wiki/Gawain Unnamed Sir Gawain] , (cousin) , |
+| allies | The Order, Mysterious Figure |
+| enemies | Half breeds, The Rebellion |
+| voiced_by | Graham McTavish |
+| mocap | Graham McTavish |
+| image1 | Sebastian Malory Portrait.jpg |
+
+## Content
+
 - Sebastian Malory ***(spelled ***'Sebastien**** in-game), formerly known as ****Sir Perceval****, was one of the senior knights of [The ](the Order)[Order), and a supporting character in [The Order: 1886](Order](the)(The Order: 1886). He served as a mentor and long-time friend of the game's protagonist, [The second Knight to hold the title of **Sir Perceval*' after his father, Malory having no offspring was succeeded by his apprentice, [Marquis de Lafayette](Grayson](Grayson).)(Marquis de Lafayette).
 
 Malory accompanies Grayson during [and [Agamemnon Rising](Inequalities](Inequalities))(Agamemnon Rising).
@@ -37,7 +66,6 @@ Despite his stubbornness, he was held in high esteem among his peers. The expert
 
 Malory was shown to be empathetic, such as when he comforted the downed officer during Inequalities, or when he attempted to reason with the Rebel who ultimately took his life. He also had a dry sense of humor and can be heard mocking Grayson and Lafayette through various points in the game.
 ## Legend
-[thumb|290px|Portrait of Sebastian](Whitechapel](Whitechapel),)(File:B-5HPEcVAAAbZ9h.jpg)
 
 Sir Perceval's motto, ‘Per Fidem Intrepidus’, means ‘Fearless Through Faith’. The Sigil features a lion and a stag, rampant either side of a semi of plain crosslets. As in Galahad's Sigil, the lion - historically regarded as the king of beasts symbolizes bravery, valor, strength and royalty.
 
@@ -53,14 +81,13 @@ The poem concludes with the death of Sir Perceval after numerous adventures. If 
 
 ## Killed Victims:
 - This list shows the victims Sebastien has killed:*
-- Various [Breeds)
-- Various [Humans](Half-breeds](Half)(Humans)
-- [The Red Knight](https://en.wikipedia.org/wiki/Sir_Perceval_of_Galles) - The Knight who killed his father.
+- Various [Half-breeds](Whitechapel](Whitechapel),)(Half Breeds)
+- Various [* [https://en.wikipedia.org/wiki/Sir_Perceval_of_Galles The Red Knight](Humans](Humans)) - The Knight who killed his father.
 - The Red Knight's [Mother](https://en.wikipedia.org/wiki/Sir_Perceval_of_Galles)
 - A giant [Sultan](https://en.wikipedia.org/wiki/Sultan) - Rescued a Princess whose family had been killed by the giant. She would later become Sebastien's wife.
 
 ## Trivia
-[Geoffrey as Perceval in *Excalibur* (1981).](thumb|220x220px|Paul)(File:1118full-excalibur-screenshotper.png)
+
 - His Knighted name, [Sir Percival](http://en.wikipedia.org/wiki/Percival), comes from the Knight of the Round Table in Arthurian legends famous for his involvement in the quest for the Holy Grail.
 - He resembles an older version of Perceval from the 1981 movie **[Excalibur](https://en.wikipedia.org/wiki/Excalibur_%28film%29)**; an medieval-fantasy movie based on **Le Morte d'Arthur** .
 - According to [Tesla](Nikola)(Nikola Tesla), he was the Knight Commander before Alastair D'Argyll but [resigned](http://madeofashandsmoke.tumblr.com/post/118443663030/the-diary-of-nikola-tesla-the-order-of-royal).
@@ -74,5 +101,3 @@ The poem concludes with the death of Sir Perceval after numerous adventures. If 
 ## References
 
 - [https://theorder.playstation.com/identify/characters/perceval Sebastian Malory PlayStation Character Profile](Uncharted](wikipedia:Uncharted))
-[Order](Category:The)(Category:The Order)
-[[Category:Humans](Category:Characters](Category:Characters))(Category:Humans)

@@ -4,6 +4,33 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| title1 | Marquis de Lafayette |
+| name | Marie-Joseph Paul Yves Roch Gilbert du Motier, Marquis de Lafayette |
+| age | 129 years old , (in 1886) |
+| status | Alive |
+| based_on | [https://en.wikipedia.org/wiki/Gilbert_du_Motier,_Marquis_de_Lafayette Marquis de Lafayette] , (historical figure) |
+| ethnicity | Caucasian |
+| nationality | French |
+| race | Human |
+| gender | ♂ Male |
+| hair | Brown |
+| eyes | Blue |
+| occupation | Military Officer, Knight of the Round Table |
+| motto | "Vive la liberté", "Per Fidem Intrepidus" |
+| affiliation | US Army, French Army, The Order |
+| family | [https://en.wikipedia.org/wiki/Adrienne_de_La_Fayette Adrienne de La Fayette] , (wife), [https://en.wikipedia.org/wiki/Georges_Washington_de_La_Fayette Georges Washington de La Fayette], (son), Henriette , (daughter), Anastasie , (daughter), Virginie , (daughter) |
+| allies | The Order, Grayson, [https://en.wikipedia.org/wiki/George_Washington George Washington] |
+| enemies | Half breeds, The English , (formerly) |
+| voiced_by | Frederik Hamel |
+| mocap | Frederik Hamel |
+| image1 | Marquis de Lafayatte Portrait.jpg |
+
+## Content
+
 - Marquis de Lafayette***, also known as ***Gilbert du Motier** *and the third ***Sir Perceval***, is a supporting character in [Order: 1886](The)(The Order: 1886). He is based on the historical figure of [the same name](https://en.wikipedia.org/wiki/Gilbert_du_Motier,_Marquis_de_Lafayette). Lafayette serves as [Malory) apprentice, who ascends to his former mentor's title upon the decretion. He is close friends with [Grayson](Sebastien’s](Sebastian)(Grayson) and a friendly rival to [D’Argyll).
 
 Lafayette accompanies the player during [Inequalities](Isabeau](Isabeau)(Inequalities), [Rising](Agamemnon)(Agamemnon Rising) and [Siege](Under)(Under Siege).
@@ -48,6 +75,7 @@ Following the French Revolution he largely disappeared from public life – repo
 ## Trivia
 - The name Lafayette is a reference to the real [de Lafayatte](Marquis)(wikipedia:Gilbert_du_Motier,_Marquis_de_Lafayette) who was a French Military officer during the French Revolution. He is often referred to as "The Hero of Two Worlds" (Le Héros des Deux Mondes in French).
 
-## Gallery [## References
-- [https://theorder.playstation.com/identify/characters/lafayette Marquis de Lafayette PlayStation Character Profile](Category:Humans](Category:Humans))
-[[Category:The Order](Category:Characters](Category:Characters))(Category:The Order)
+## Gallery 
+
+## References
+- [Marquis de Lafayette PlayStation Character Profile](https://theorder.playstation.com/identify/characters/lafayette)

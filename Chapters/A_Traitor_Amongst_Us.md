@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | A Traitor Amongst Us |
+| image | 250px |
+| previous | Brothers in Arms |
+| next | Between Life and Death |
+| collectibles | N/A |
+
+## Content
+
 - A Traitor Amongst Us** is the [chapter](twelfth)(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -15,11 +27,8 @@ Sir Galahad kneels before the Council as the Chancellor lists off Galahad's crim
 There are no objectives in this chapter.
 
 ## Walkthrough
-[px](thumb|center|335)(File:A Traitor Amongst Us - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

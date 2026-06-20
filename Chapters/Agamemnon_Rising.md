@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Agamemnon Rising |
+| image | 250px |
+| previous | An Endless Battle |
+| next | In the Darkest Hour |
+| collectibles | 1x Object, 2x Phonograph Cylinder, 1x Newspaper, 2x Photograph, 1x Document |
+
+## Content
+
 - Agamemnon Rising** is the [fifth chapter](Document](Document))(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*.
 
 ## Synopsis
@@ -30,7 +42,6 @@ Defeat the rebels in the kitchen. Galahad will be separated from Perceval at the
 - Find the rebel saboteurs.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Agamemnon Rising - Hard - Video Guide)
 
 ## Collectibles
 There are a total of 7 collectibles in Chapter 5.
@@ -41,8 +52,6 @@ There are a total of 7 collectibles in Chapter 5.
     - [Phonograph Cylinder](Newspaper](Newspaper)**)(Phonograph Cylinder)** #7: On a table in the middle of the armory. You will come here through normal story progress after a lengthy cutscene.
     - [#10: Again in the armory, but in the locked room where all the weapons are. Disrupt the power lock to get access.
     - [Item](Document](Document)**)(Item)** #10: Once you leave the armory, travel through the corridor and look for a corpse in the next room.
-    - [#4: After traveling through the kitchen, there will be a cutscene where you forge ahead alone. After the cutscene, keep an eye on the right side of the corridor.
+    - [Photograph](Photograph)** #4: After traveling through the kitchen, there will be a cutscene where you forge ahead alone. After the cutscene, keep an eye on the right side of the corridor.
 
 ## Videos
-
-[Category:Chapters](Photograph](Photograph)**)(Category:Chapters)

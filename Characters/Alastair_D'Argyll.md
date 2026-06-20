@@ -4,6 +4,34 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Alastair D'Argyll |
+| age | Several centuries old |
+| status | Deceased † |
+| cause_of_death | Shot by Grayson |
+| based_on | [https://en.wikipedia.org/wiki/Michael_Fassbender Michael Fassbender] , (actor) |
+| ethnicity | Caucasian |
+| nationality | Unspecified / Scottish ? |
+| race | Half breed / Lycan (Elder) |
+| gender | ♂ Male |
+| hair | Red |
+| eyes | Grey |
+| occupation | Knight of the Round Table , (formerly) Knight Commander , (formerly), Lycan Leader , (formerly) |
+| motto | "Per Virtus Vincemus" |
+| affiliation | Knights of the Round Table , (formerly), The Company, (formerly) |
+| family | Unnamed father †, [http://theorder1886.wikia.com/wiki/Baron_Augustus_D'Argyll Augustus D'Argyll] , (adoptive father), Isabeau D'Argyll , (adoptive sister), [https://en.wikipedia.org/wiki/Galahad Unnamed Sir Galahad] †, (adoptive brother) |
+| allies | Grayson , (formerly), Jacob van Neck, Lycan Soldiers |
+| enemies | Grayson, |
+| voiced_by | Matthew Waterson |
+| mocap | Matthew Waterson |
+| title1 | Alastair D'Argyll |
+| image1 | Tobiaskwanalastair.png |
+
+## Content
+
 - Alastair D'Argyll***, formerly known as ***Sir Lucan ***and Knight Commander of [Order](The)(The Order), was the main antagonist in [Order: 1886](The)(The Order: 1886). He was the adopted son of the [Chancellor](Lord)(Baron Augustus D'Argyll) and the older stepbrother of [D'Argyll](Isabeau)(Isabeau D'Argyll). He fought for the life of The Order, while torn between his family and position, later revealing himself to be a [Alastair accompanies [Grayson](Lycan](Lycan).)(Grayson) during [Siege](Under)(Under Siege) and [in Arms](Brothers)(Brothers in Arms).
 
 ## Biography
@@ -36,7 +64,3 @@ During the game's final conversation, Alastair is remorseful and melancholic, ha
 - Alastair shares similarities with [Liquid Snake](http://metalgear.wikia.com/wiki/Liquid_Snake) from [Metal Gear Solid](http://metalgear.wikia.com/wiki/Metal_Gear_Solid); ranging from his voice to often calling the protagonist their 'brother'.
 
 ## Gallery
-
-__NOTOC__
-[[Category:The Order](Category:Characters](Category:Characters))(Category:The Order)
-[[Category:Enemies](Category:Antagonists](Category:Antagonists))(Category:Enemies)

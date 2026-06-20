@@ -4,6 +4,8 @@
 
 ---
 
+## Content
+
 This page is dedicated to all members of Ready At Dawn who helped develop The Order: 1886 which included 150-200 people who worked on it.
 
 ## Studio
@@ -153,6 +155,3 @@ Evan Mead - Animator
 Patrick Bryan - Animator
 
 Simone Kulczycki - Senior Engine Programmer
-
-__NOTOC__
-[Category:Developers](Category:Developers)

@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | A Knight of Old |
+| image | 250px |
+| previous | Between Life and Death |
+| next | To Save a Life |
+| collectibles | N/A |
+
+## Content
+
 - A Knight of Old** is the [chapter](fourteenth)(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -15,11 +27,8 @@ Lakshmi explains that she received her blackwater from Sir Bors de Ganis, a man 
 - Escape to Whitechapel.
 
 ## Walkthrough
-[px](thumb|center|335)(File:A Knight of Old - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

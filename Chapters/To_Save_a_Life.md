@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | To Save a Life |
+| image | 250px |
+| previous | A Knight of Old |
+| next | Brother, Let Us Embrace |
+| collectibles | 1x Newspaper, 1x Document, 1x Phonograph Cylinder, 1x Photograph |
+
+## Content
+
 - To Save a Life** is the [fifteenth chapter](Photograph](Photograph))(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -23,7 +35,6 @@ Tesla is holding an arc gun and is quite beat up. Galahad helps him to safety th
 - Go to Tesla's lab.
 
 ## Walkthrough
-[px](thumb|center|335)(File:To Save a Life - Hard - Video Guide)
 
 ## Collectibles
 The final 4 collectibles are in this chapter.
@@ -31,8 +42,6 @@ The final 4 collectibles are in this chapter.
     - [#10: At the beginning of the chapter, in the first room you enter you'll find the newspaper.
     - [Document](Newspaper](Newspaper)**)(Document)** #16: From the newspaper, descend the stairs and enter the room to your left. Behind the door you will find the document.
     - [Cylinder](Phonograph)(Phonograph Cylinder)** #16: (The Anarchists 29.11.86) After killing the first group of enemies, look for the path to split left and right. Head left to find a crate at the end of a corridor.
-    - [#11: After fighting some major battles, the ceiling will start to shake. After breaking through a barricade to enter a door, look for the photograph here.
+    - [Photograph](Photograph)** #11: After fighting some major battles, the ceiling will start to shake. After breaking through a barricade to enter a door, look for the photograph here.
 
 ## Videos
-
-[Category:Chapters](Photograph](Photograph)**)(Category:Chapters)

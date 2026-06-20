@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | In the Darkest Hour |
+| image | 250px |
+| previous | Agamemnon Rising |
+| next | The Knighthood |
+| collectibles | N/A |
+
+## Content
+
 - In the Darkest Hour** is the [chapter](sixth)(:Category:Chapters) in *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -21,11 +33,8 @@ Galahad looks through Sir Perceval's things before Lucan retrieves him. Galahad 
 There are no objectives in this chapter.
 
 ## Walkthrough
-[px](thumb|center|335)(File:In the Darkest Hour - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

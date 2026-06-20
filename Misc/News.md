@@ -4,6 +4,14 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| action | purge |
+
+## Content
+
 This page lists news items posted at the wiki.
 
 - Anybody may post news items which are related to *The Order: 1886* games, as well as the wiki itself.
@@ -15,5 +23,3 @@ News
 plain
 date
 News
-
-[Category:News](Category:News)

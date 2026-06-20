@@ -4,6 +4,8 @@
 
 ---
 
+## Content
+
 - Phonograph Cylinders** are a collectible item found in *[Order: 1886](The)(The Order: 1886)*.
 
 ### Audio Files
@@ -23,4 +25,3 @@
 - The Anarchists 29.09.86: [Anarchists 29.09.86 (English).wav](file:The)(file:The Anarchists 29.09.86 (English).wav)
 - The Anarchists 29.11.86: [Anarchists 29.11.86 (English).wav](file:The)(file:The Anarchists 29.11.86 (English).wav)
 - The Captain's Testament: [Captain's Testament (English).mp3](file:The)(file:The Captain's Testament (English).mp3)
-[[Category:Phonograph Cylinders](Category:Collectibles](Category:Collectibles))(Category:Phonograph Cylinders)

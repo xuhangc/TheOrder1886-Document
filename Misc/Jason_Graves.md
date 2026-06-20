@@ -2,6 +2,8 @@
 
 ---
 
+## Content
+
 - Jason Graves** is an American television, film, and video game music composer. His works include the musical scores for *Dead Space*, *Alpha Protocol*, *Tomb Raider*, *The Order: 1886*, *Until Dawn*, *Evolve* and *Far Cry Primal*.
 
 ## Video games

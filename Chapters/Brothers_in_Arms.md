@@ -4,6 +4,17 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Brothers in Arms |
+| image | 250px |
+| previous | Confrontations |
+| next | A Traitor Amongst Us |
+
+## Content
+
 - Brothers in Arms** is the [chapter](eleventh)(:Category:Chapters) in *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -42,7 +53,6 @@ This will trigger a cut scene. Lakshmi will find the evidence they are searching
 - Pursue Lucan.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Brothers in Arms - Hard - Video Guide)
 
 ## Collectibles
 There are a total of 18 collectibles in this chapter.
@@ -64,8 +74,6 @@ There are a total of 18 collectibles in this chapter.
     - [Photograph](Item](Item)**)(Photograph)** #10: When you're In the archives, you'll find the photograph at the very end of the room.
     - [#13: In the archives, look on in the cupboard on the right side of the room.
     - [Phonograph Cylinder](Item](Item)**)(Phonograph Cylinder)**: (Chopin, Prelude in E-Minor 'Dying Away') When in the archives, look on the right side of the room. Inspect the cupbard and the phonograph will be inside it.
-    - [#14: In the archives, on right side of the room inspect the paper on the table.
+    - [Item](Item)** #14: In the archives, on right side of the room inspect the paper on the table.
 
 ## Videos
-
-[Category:Chapters](Item](Item)**)(Category:Chapters)

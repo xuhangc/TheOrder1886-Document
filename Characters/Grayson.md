@@ -4,6 +4,31 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| title1 | Grayson |
+| name | Grayson |
+| age | Approx. 400 years old |
+| status | Alive |
+| ethnicity | Caucasian |
+| nationality | English |
+| race | Human |
+| gender | ♂ Male |
+| hair | Brown , (greying) |
+| eyes | Green |
+| occupation | Knight of the Round Table , formerly |
+| motto | "Post Tenebras Veritas" |
+| affiliation | The Order , (formerly), The Rebellion |
+| allies | The Order, (formerly), Marquis de Lafayette, Nikola Tesla, The Rebellion |
+| enemies | Alastair D'Argyll, Jacob van Neck, The Order, Half breeds |
+| voiced_by | Steve West |
+| mocap | Steve West |
+| image1 | Grayson Portrait.jpg |
+
+## Content
+
 - Grayson***, formerly known as ***Sir Galahad***, is the main protagonist in [Order: 1886](The)(The Order: 1886). He was a Knight of [Order](The)(Knights of the Round Table) before being convicted of sedition against the establishment. Although the epilogue shows Grayson and [Tesla](Nikola)(Nikola Tesla) remain associates, it is unclear whether he joined [Rebellion](The)(The Rebellion), or if he now operates alone.
 
 He is a protégé of [Malory](Sebastien)(Sebastian Malory) and the mentor, as well as hinted lover of [D’Argyll](Isabeau)(Isabeau D’Argyll). He was also close to [D'Argyll](Alastair)(Alastair D'Argyll) and remains friends with [de Lafayette](Marquis)(Marquis de Lafayette), even after his sentencing.
@@ -63,7 +88,7 @@ According to legend, Galahad saw the final secrets of the Grail in a final visio
 - various [Humans](Half-breeds](Half)(Humans) - Rebels / Companymen / Redcoats / etc.
 
 ## Other Appearances
-[joins Shuhei Yoshida in Super Time Force Ultra.](thumb|200x200px|Grayson)(File:Timforcegrayson.png)
+
 Grayson appeared in [Little Big Planet 3](http://littlebigplanet.wikia.com/wiki/LittleBigPlanet_3) as payed downloadable content. In selected countries, pre-order copies of The Order: 1886 came with a figurine of Grayson's [Grayson is also an unlockable character in the PlayStation 4 and PlayStation Vita versions of [https://en.wikipedia.org/wiki/Super_Time_Force Super Time Force Ultra](Sackboy](Sackboy).). 
 
 ## Trivia
@@ -77,6 +102,3 @@ Grayson appeared in [Little Big Planet 3](http://littlebigplanet.wikia.com/wiki/
 
 ## References
 - [Grayson PlayStation Character Profile](https://theorder.playstation.com/identify/characters/galahad)
-
-__NOTOC__
-[[Category:The Order](Category:Characters](Category:Characters))(Category:The Order)

@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Inequalities |
+| image | 250px |
+| previous | Amongst Equals |
+| next | An Endless Battle |
+| collectibles | 3x Newspaper, 3x Object, 4x Document, 2x Phonograph Cylinder, 1x Photograph |
+
+## Content
+
 - Inequalities** is the [third chapter](Photograph](Photograph))(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -43,7 +55,6 @@ Galahad will be shot, but he’ll use the Blackwater to recover. Inspect the map
 - Use the Underground to get to the Hospital.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Inequalities - Hard - Video Guide)
 
 ## Collectibles
 There are a total of 14 collectibles in Chapter 3.
@@ -63,5 +74,3 @@ There are a total of 14 collectibles in Chapter 3.
     - [Newspaper](Document](Document)**)(Newspaper)** #4: After using thermite to destroy a bridge you have to jump over to a balcony of a building. Enter the building and inside (on the top floor where you enter) is the last collectible of this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

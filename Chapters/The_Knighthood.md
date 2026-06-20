@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | The Knighthood |
+| image | 250px |
+| previous | In the Darkest Hour |
+| next | Under Siege |
+| collectibles | N/A |
+
+## Content
+
 - The Knighthood** is the [chapter](seventh)(:Category:Chapters) in *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -17,11 +29,8 @@ Galahad stands up to the Chancellor for smearing Sebastian’s name, but is inte
 There are no objectives in this chapter.
 
 ## Walkthrough
-[px](thumb|center|335)(File:The Knighthood - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

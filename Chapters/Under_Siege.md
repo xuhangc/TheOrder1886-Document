@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Under Siege |
+| image | 250px |
+| previous | The Knighthood |
+| next | An Uneasy Alliance |
+| collectibles | N/A |
+
+## Content
+
 - Under Seige** is the eighth chapter in *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -20,11 +32,8 @@ Galahad goes to the brothel, and meets with an Indian woman, Lakshmi, who appear
 - Follow Lakshmi.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Under Siege - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

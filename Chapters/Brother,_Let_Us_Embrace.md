@@ -4,6 +4,17 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Brother, Let Us Embrace |
+| image | 250px |
+| previous | To Save a Life |
+| next | A Knight No More |
+
+## Content
+
 - Brother, Let Us Embrace** is the sixteenth and final chapter of *[Order: 1886](The)(The Order: 1886)*
 
 December 3, 1886 - Telsa's Lab, Westminster Palace
@@ -15,8 +26,5 @@ The Chancellor arrives just in time to hear Lucan's speak of his Lycan kin and h
 Lucan says that there may be one day when the two of them will know true peace, then Galahad shoots him.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Brother, Let Us Embrace - Hard - Video Guide)
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

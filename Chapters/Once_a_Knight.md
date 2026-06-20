@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Once a Knight |
+| image | 250px |
+| previous | N/A |
+| next | Always a Knight |
+| collectibles | No collectibles |
+
+## Content
+
 - Once a Knight** is the [chapter](prologue)(:Category:Chapters) in *[Order: 1886](The)(The Order: 1886)*.
 
 PART 1: Tortured
@@ -33,6 +45,3 @@ Complete the QTE to kill your enemy and then press the Triangle button at the do
 PART 5: No Way Out
 
 Use the QTE to complete the Prologue! Welcome to The Order: 1886!
-
-[px](thumb|center|335)(File:Prologue Once a Knight Video Guide)
-[Category:Chapters](Category:Chapters)

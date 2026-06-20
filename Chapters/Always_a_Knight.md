@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Always a Knight |
+| image | 250px |
+| previous | Once a Knight |
+| next | Amongst Equals |
+| collectibles | 1x Newspaper, 1x Phonograph Cylinder, 1x Photograph, 1x Document, 1x Object |
+
+## Content
+
 - Always a Knight** is the [first chapter](Object](Object))(:Category:Chapters) in *[Order: 1886](The)(The Order: 1886)*.
 
 ## Synopsis
@@ -34,20 +46,16 @@ Sir Perceval captured one of the [Breeds](Half)(Half Breeds). After sending the 
 - Pursue the Lycan
 
 ## Walkthrough
-[thumb|center|335 px](Whitechapel](Whitechapel).)(File:The Order-Always a Knight - Hard - Video Guide)
 
 ## Collectibles
 There are a total of 5 collectibles in Chapter 1.
 
-  - [#1: After descending from the roof, walk through the door past the elevator shaft and look for the newspaper off the desk on the left wall.
+  - [Newspaper](Whitechapel](Whitechapel).)(Newspaper)** #1: After descending from the roof, walk through the door past the elevator shaft and look for the newspaper off the desk on the left wall.
 
-  - [Photograph](Newspaper](Newspaper)**)(Photograph)** #1: After coming down from the top floor, look for the photo on the bar across from the base of the stairs.
+  - [#1: After coming down from the top floor, look for the photo on the bar across from the base of the stairs.
 
-  - [Cylinder](Phonograph)(Phonograph Cylinder)** #1: The first phonograph cylinder, Le Morte D'Arthur, rests on a table to the right of the elevator maintenance worker.
+  - [Phonograph Cylinder](Photograph](Photograph)**)(Phonograph Cylinder)** #1: The first phonograph cylinder, Le Morte D'Arthur, rests on a table to the right of the elevator maintenance worker.
 
   - [#1: After climbing down from the fire escape, pick up the document off the trash can to the left of the door the civilian goes through.
 
   - [Object](Document](Document)**)(Object)** #1: Before meeting with [Igraine](Lady)(Lady Igraine), look for the flask on top of the barrel that sits on the left-hand side of the street. You can find it past three NPCs.
-
-__NOTOC__
-[Category:Chapters](Category:Chapters)

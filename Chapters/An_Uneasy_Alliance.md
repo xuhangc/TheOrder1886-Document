@@ -4,6 +4,17 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | An Uneasy Alliance |
+| image | 250px |
+| previous | Under Siege |
+| next | Confrontations |
+
+## Content
+
 - An Uneasy Alliance** is the [ninth chapter](Confrontations](Confrontations))(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*.
 
 ## Synopsis
@@ -38,7 +49,6 @@ As Lakshmi and Galahad begin to set the crates on fire, guards swarm the warehou
 - Eliminate the Lycans.
 
 ## Walkthrough
-[px](thumb|center|335)(File:An Uneasy Alliance - Hard - Video Guide)
 
 ## Collectibles
 There are a total of 13 collectibles in this chapter.
@@ -58,5 +68,3 @@ There are a total of 13 collectibles in this chapter.
     - [Object](Document](Document)**)(Object)** #9: At the end of the that same storage room, look for the object on the table.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

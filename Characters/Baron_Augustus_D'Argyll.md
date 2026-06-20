@@ -4,6 +4,34 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| title1 | Augustus D'Argyll |
+| image1 | Tobiaskwanlordchancellor-0.png |
+| name | Lancelot du Lac |
+| alias | Galahad , (true name), Augustus D'Argyll |
+| age | Several centuries old |
+| status | Alive |
+| based_on | [https://en.wikipedia.org/wiki/Lancelot Lancelot of the Lake] , (mythological character) |
+| ethnicity | Caucasian |
+| nationality | French ? |
+| race | Human |
+| gender | ♂ Male |
+| hair | Grey |
+| eyes | Blue |
+| occupation | Knight of the Round Table , (formerly), Lord Chancellor |
+| motto | "Primus Inter Pares" |
+| affiliation | The Order |
+| family | Alastair D'Argyll † , (adoptive son ), Isabeau D'Argyll , (adoptive daughter) , [https://en.wikipedia.org/wiki/Galahad Unnamed Sir Galahad] † , (son) , [https://en.wikipedia.org/wiki/Guinevere Queen Guinevere] , (lover), [https://en.wikipedia.org/wiki/Elaine_of_Corbenic Elaine of Corbenic] † , (lover), |
+| allies | The Order, |
+| enemies | King Arthur, (formerly), [https://en.wikipedia.org/wiki/Gawain Sir Gawain], (formerly), Grayson |
+| voiced_by | [http://www.imdb.com/name/nm0339919/?ref_=tt_cl_t5 Paul Gregory] |
+| mocap | [http://www.imdb.com/name/nm0339919/?ref_=tt_cl_t5 Paul Gregory] |
+
+## Content
+
 Baron Augustus D'Argyll, formerly known as 'Lancelot du Lac', or by his real name 'Galahad', is the Lord Chancellor and current leader of [Knights of The Round Table](The)(Knights of the Round Table). He was the tertiary antagonist in [Order: 1886](The)(The Order: 1886), he commands The Round Table throughout [Arthur](King)(King Arthur)'s absence. He is also the adoptive parent of two Knights; [D’Argyll) and [Alastair](Isabeau](Isabeau)(Alastair D'Argyll), and biological father of the first [Sir Galahad](https://en.wikipedia.org/wiki/Galahad).
 
 In [Equals](Amongst)(Amongst Equals), [de Lafayette) asks if the baron had fought alongside Arthur, to which [Grayson](Lafayette](Marquis)(Grayson) replies, "That is the legend". The coat of arms displayed on Augustus' uniform, and seat to which he is assigned at The Round Table are of [Sir Lancelot](https://en.wikipedia.org/wiki/Lancelot). It is never stated that he is the original Lancelot, but only implicated. An official art book for The Order, titled 'Blackwater Archives', also confirms his Knight title.
@@ -27,7 +55,7 @@ Later in 1886, the East End of London saw the rise of [Rebellion](The)(The Rebel
 
 After witnessing the chaos transpire within the district, [Malory](Sebastien)(Sebastian Malory) and his team requested the council's permission to investigate Whitechapel. Both the council and the Lord Chancellor denied them sanction. Later the Knight Commander, Alastair D'Argyll, granted Malory entry so long as his team remained covert.
 
-Throughout the campaign of The Order: 1886, Augustus presents a villainous persona; a man who will admonish any Knight that challenges The Order. Such is the case with Malory and Grayson.[seat in The Round Table.](thumb|300x300px|Lancelot's)(File:The Order 1886 20170213085014.png)In Amongst Equals, Malory alludes to Arthur, quoting that he did not bother with jurisdiction while opposing the fictitious [Emperor Lucius](https://en.wikipedia.org/wiki/Lucius_Tiberius). Augustus proceeds to alarm the other Knights of outside forces influencing their Order. The council interprets this as the Lord Chancellor accusing Malory of corruption. 
+Throughout the campaign of The Order: 1886, Augustus presents a villainous persona; a man who will admonish any Knight that challenges The Order. Such is the case with Malory and Grayson.In Amongst Equals, Malory alludes to Arthur, quoting that he did not bother with jurisdiction while opposing the fictitious [Emperor Lucius](https://en.wikipedia.org/wiki/Lucius_Tiberius). Augustus proceeds to alarm the other Knights of outside forces influencing their Order. The council interprets this as the Lord Chancellor accusing Malory of corruption. 
 
 Augustus later utilized Malory's death to delineate how defying The Order will result in tragedy. But Grayson took offense on how he spoke of his former mentor and disrupted the lecture.
 
@@ -63,9 +91,7 @@ One of the more evident interactions was with Malory, who didn't get along with 
 ## Trivia
 - [is one of the most prominent figures of the Arthurian legend, who is often featured in pop culture.
 - His design resembles the deranged Lancelot in the second half of 1981's **[https://en.wikipedia.org/wiki/Excalibur_%28film%29 Excalibur](Lancelot](wikipedia:Lancelot))**; an medieval-fantasy movie based of **Le Morte d'Arthur** .
-- In the Arthurian legend, [was the true name of Lancelot, which his son later inherited. Coincidentally, Galahad is the Knight title of The Order: 1886's protagonist, Grayson.
+- In the Arthurian legend, [Galahad](wikipedia:Galahad) was the true name of Lancelot, which his son later inherited. Coincidentally, Galahad is the Knight title of The Order: 1886's protagonist, Grayson.
 - During the final chapter, he is aiming a gun with his left hand. Earlier, he is seen using his right hand to pick up a sword. It is possible he is ambidextrous.
 
 ## Gallery
-[Category:Characters](Galahad](wikipedia:Galahad))(Category:Characters)
-[Order](Category:The)(Category:The Order)

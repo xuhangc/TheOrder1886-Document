@@ -4,6 +4,8 @@
 
 ---
 
+## Content
+
 - Newspapers** are a collectible item found in *[Order: 1886](The)(The Order: 1886).* There are a total of ten newspapers to find in the game, and reading all of them will award the player with the trophy [The content of the newspapers, which [Galahad](Well-Read](Trophies).)(Grayson) can pick up and examine in the game, is shown below in order of when they are encountered. All text is copied exactly, including some apparent spelling and grammar errors that made it into the game. Inclusions in box brackets are intended to ease the reading of the newspaper content.
 
 Interestingly, despite *The Order: 1886* being set in Victorian London, the newspapers use almost exclusively American variants of British English words.
@@ -180,4 +182,3 @@ SEARCH FOR ANSWERS CONTINUES
 Scotland Yard would not go so far as to corroborate the Serjeant’s story, but Police Commissioner Doyle conceded that the man who leapt was clearly no ordinary man. How he found himself there and what he was doing are as mysterious as the man himself. What we do know and can report is this. An able-bodied man leapt from the top of the Palace of Westminster’s Central Tower. No body was found and no trace of wrong-doing, dynamite or otherwise, was present at the scene.
 
 Until a body is found, or evidence is uncovered, the case is being labeled as that of a lost soul ending his life through means of suicide.
-[[Category:Newspapers](Category:Collectibles](Category:Collectibles))(Category:Newspapers)

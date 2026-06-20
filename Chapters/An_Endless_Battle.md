@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | An Endless Battle |
+| image | 250px |
+| previous | Inequalities |
+| next | Agamemnon Rising |
+| collectibles | 8x Item, 2x Document, 1x Photograph, 2x Phonograph Cylinder |
+
+## Content
+
 - An Endless Battle** is the [chapter](fourth)(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*.
 
 ## Synopsis
@@ -38,7 +50,6 @@ Once you’ve looked through all these items, use the Stamford Lockpick to enter
 - Get Igraine and leave the Hospital.
 
 ## Walkthrough
-[px](thumb|center|335)(File:An Endless Battle - Hard - Video Guide)
 
 ## Collectibles
 There are a total of 13 collectibles in Chapter 4.
@@ -55,8 +66,6 @@ There are a total of 13 collectibles in Chapter 4.
     - [Item](Item](Item)**)(Item)** #8: Rebel hideout, inside the locked room (use lockpick to open). Inspect the blue coats.
     - [Cylinder](Phonograph)(Phonograph Cylinder)** #4: THE ANARCHISTS 29.09.86: Rebel hideout, inside locked room (use lockpick to open). Open the chest to find this cylinder.
     - [Cylinder](Phonograph)(Phonograph Cylinder)** #5: ALL THROUGH THE NIGHT: Rebel hideout, inside locked room (use lockpick to open). On the table.
-    - [#9: Rebel hideout, inside locked room (use lockpick to open). Inspect the cupboard in the corner of the room.
+    - [Item](Item)** #9: Rebel hideout, inside locked room (use lockpick to open). Inspect the cupboard in the corner of the room.
 
 ## Videos
-
-[Category:Chapters](Item](Item)**)(Category:Chapters)

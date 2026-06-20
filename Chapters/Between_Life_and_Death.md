@@ -4,6 +4,18 @@
 
 ---
 
+## Properties
+
+| Property | Value |
+|----------|-------|
+| name | Between Life and Death |
+| image | 250px |
+| previous | A Traitor Amongst Us |
+| next | A Knight of Old |
+| collectibles | N/A |
+
+## Content
+
 - Between Life and Death** is the [chapter](thirteenth)(:Category:Chapters) of *[Order: 1886](The)(The Order: 1886)*
 
 ## Synopsis
@@ -31,11 +43,8 @@ Galahad finally wakes. Lakshimi helps Galahad steady himself, then she leaves as
 There are no objectives in this chapter.
 
 ## Walkthrough
-[px](thumb|center|335)(File:Between Life and Death - Hard - Video Guide)
 
 ## Collectibles
 There are no collectibles in this chapter.
 
 ## Videos
-
-[Category:Chapters](Category:Chapters)

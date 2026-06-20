@@ -4,7 +4,8 @@
 
 ---
 
-[Thermite Rifle](thumb|The)(File:Thermite_Gun_In_game.jpg)[Arc Rifle](thumb|The)(File:Arc_Gun_in_Game.jpg)[Combo Gun](thumb|300px|right|The)(File:Combo Gun.jpeg)
+## Content
+
 Weapons have a crucial role in [Order](The)(Knights of the Round Table). Since the beginning of the war, King Arthur and his Knights have used multiple types of weaponry along with [to prevail against the [Half breeds](Blackwater](Blackwater))(Half breeds).
 
 They are made or modified by [Tesla](Nikola)(Nikola Tesla) and given to the Knights of the Order. Yet some those weapons issued for the knights were used by [Rebellion](The)(The Rebellion) as well.
@@ -32,5 +33,3 @@ During the course of history, many weapons were devised and used to fight off th
 - [Revolver](Duelist)(Duelist Revolver): A twin guns revolver that shoots two bullets at once. Very powerful at short range.
 
 - [1 Service Revolver](MK)(MK 1 Service Revolver): A medium powered revolver used by many NPC's. Very common ingame.
-[[Category:Weapons](Category:Technology](Category:Technology))(Category:Weapons)
-[Category:Objects](Category:Objects)

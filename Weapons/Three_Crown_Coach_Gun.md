@@ -4,5 +4,6 @@
 
 ---
 
-[The **Three Crown Coach Gun** is a [weapon](thumb|220x220px](File:Scot-andreason-tripplebarrel.jpg))(:Category:Weapons) found in *[Order: 1886](The)(The Order: 1886)*. A triple barreled shotgun that fires three slugs simultaneously.
-[[Category:Primary Weapons](Category:Weapons](Category:Weapons))(Category:Primary Weapons)
+## Content
+
+The **Three Crown Coach Gun** is a [found in *[The Order: 1886](weapon](:Category:Weapons))(The Order: 1886)*. A triple barreled shotgun that fires three slugs simultaneously.
